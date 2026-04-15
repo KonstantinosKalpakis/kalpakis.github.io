@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Οι Πίτες του Πίτου</title>
+    </head>
+    <body>
+        <header>
+            <h2><a href="index.html">Οι Πίτες του Πίτου</a></h2>
+            <p>Πάρε μου μία ...πίτα</p>
+            <nav>
+                <ul>
+                    <li><a href="store.html">Κατάστημα</a></li>
+                    <li><a href="pies.html">Πίτες</a></li>
+                    <li><a href="contact.html">Επικοινωνία</a></li>
+                </ul>
+            </nav>
+        </header>
+        <mail>
+            <h1>Οι Πίτες</h1>
+            <article>
+                <h2>Οι πίτες μας</h2>
+                <table>
+                    <tr>
+                        <td><img src="image/spanakopita.jpg"></td><td>Σπανακόπιτα:</td><td>4 €</td>
+                    </tr>
+                    <tr>
+                        <td><img src="image/manitaropita.jpg"></td><td>Μανιταρόπιτα:</td><td>5.5 €</td>
+                    </tr>
+                    <tr>
+                        <td><img src="image/prasopita.jpg"></td><td>Πρασόπιτα:</td><td>3.5 €</td>
+                    </tr>
+                    <tr>
+                        <td><img src="image/boureki.jpg"></td><td>Μπουρέκι:</td><td>4.5 €</td>
+                    </tr>
+                </table>
+                <form action="sendData" method="POST">
+                    <fieldset>
+                        <legend>
+                            Πληροφορίες Παράδοσης:
+                        </legend>
+                        <label for="txtName">Ονοματεπώνυμο:</label>
+                        <input type="text" id="txtName" name="fullName" minlength="3" maxlength="40" required size="40">
+                        (*)<br>
+                        <label for="txtAddr">Διεύθυνση(Οδός - Αριθμός):</label>
+                        <input type="text" id="txtAddr" name="addr" minlength="3" maxlength="40" required size="40">
+                        (*)<br>
+                        <label for="perioxi">Περιοχή:</label>
+                        <select id="perioxi" name="perioxi">
+                            <option value="ampelokhpoi" selected>Αμπελόκηποι</option>
+                            <option value="kypseli">Κυψέλη</option>
+                            <option value="gkyzi">Γκύζι</option>
+                            <option value="psychiko">Ψυχικό</option>
+                            <option value="lykavitos">Λυκαβητός</option>
+                        </select><br>
+
+                        <label for="txtEmail">E-mail:</label>
+                        <input type="email" id="txtEmail" name="email" minlength="3" maxlength="40" required size="40"><br>
+                        <label for="txtTel">Τηλέφωνο:</label>
+                        <input type="tel" id="txtTel" name="phote" minlength="3" maxlength="40" size="15">(*)<br>
+                        <label for="txtText">Ειδικές Πληροφορίες για την παράδοση:</label><br>
+                        <textarea id="txtText" name="message" minlength="3" maxlength="200" required cols="40" rows="6"></textarea>
+                        (*)<br>
+                        (*) Τα πεδία είναι υποχρεωτικά
+                    </fieldset>
+                    <fieldset>
+                        <legend>
+                            Παραγγελία:
+                        </legend>
+                        <ul>
+                            <li><label for="numSpanak">Σπανακόπιτες:</label>
+                                <input type="number" id="numSpanak" min="0" max="10" value="0">
+                            </li>
+                            <li><label for="numManit">Μανιταρόπιτες:</label>
+                                <input type="number" id="numManit" min="0" max="10" value="0">
+                            </li>
+                            <li><label for="numPras">Πρασόπιτες:</label>
+                                <input type="number" id="numPras" min="0" max="10" value="0">
+                            </li>
+                            <li><label for="numMpour">Μπουρέκια:</label>
+                                <input type="number" id="numMpour" min="0" max="10" value="0">
+                            </li>
+                        </ul>
+                        <input type="checkbox" name="prosf" value="prosf">Ενσωμάτωση προσφοράς στις 10 η 1 πίτα δώρο
+                    </fieldset>
+                    <fieldset>
+                        <legend>
+                            Τρόπος Πληρωμής:
+                        </legend>
+                        <input type="radio" name="payment" value="visa">VISA
+                        <input type="radio" name="payment" value="metrita">Μετρητά
+                        <input type="radio" name="payment" value="eidos">Είδος
+                    </fieldset>
+                    <input type="submit" value="Αποστολή">
+                    <input type="reset" value="Καθαρισμός">
+                </form>
+
+            </article>
+        </mail>
+        <aside>
+            <h2>Προσφορές</h2>
+            <p>Giveaway 1</p>
+            <p>Στις 10 η 1 δώρο</p>
+        </aside>
+        <footer>
+            <p>&copy; Οι Πίτες του Πίτου 2023</p>
+        </footer>
+    </body>
+</html>
